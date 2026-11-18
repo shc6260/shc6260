@@ -1,16 +1,6 @@
 <h1>신희찬 <sub>· C# / WPF Developer</sub></h1>
 
 <p>
-  <b>데스크톱 애플리케이션을 만들고, 반복되는 일을 도구로 바꿉니다.</b>
-</p>
-
-<p>
-  C#과 WPF를 주로 다루며, 의료검진 솔루션 개발·유지보수를 담당합니다.<br>
-  WinForms, EMR 연동, 데이터베이스 관리부터 배포와 운영까지 경험하고 있습니다.<br>
-  요즘은 AI를 활용한 개발 도구와 업무 자동화를 만들고 있습니다.
-</p>
-
-<p>
 <a href="https://app.notion.com/p/3db8fd347f7f81c3867ae82bfad8f2bb?pvs=204"><strong><ins>개발·프로젝트 노트</ins></strong></a>
 &nbsp; · &nbsp;
 <a href="https://app.notion.com/p/2938fd347f7f8014aa1be2f7dcc1f5df?pvs=204"><strong><ins>포트폴리오</ins></strong></a>
