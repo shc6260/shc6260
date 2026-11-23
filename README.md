@@ -1,4 +1,6 @@
-<h1>신희찬 <sub>· C# / WPF Developer</sub></h1>
+<h1>신희찬 <sub>· C# / .NET Windows Developer</sub></h1>
+
+<p>C# / .NET 기반 Windows 애플리케이션 개발자입니다.</p>
 
 <p>
 <a href="https://app.notion.com/p/3db8fd347f7f81c3867ae82bfad8f2bb?pvs=204"><strong><ins>개발·프로젝트 노트</ins></strong></a>
@@ -23,14 +25,33 @@
 
 <br>
 
-<h2>🤖 AI · 자동화</h2>
+<h2>🤖 Developer Tools · AI</h2>
+
+<table>
+<tr>
+<td width="100%" valign="top">
+<h3><a href="https://github.com/shc6260/SourceTrail">SourceTrail MCP</a></h3>
+<hr>
+<p>C# WinForms·WCF·SQL 기반 레거시 프로젝트의 코드 탐색을 지원하는 MCP 서버.</p>
+<p>Roslyn·ScriptDom 기반 정적 분석으로 화면 이벤트, 서비스 및 DB 호출 지점을 탐색하며, 공유 서버와 증분 색인으로 검색 효율을 개선합니다.</p>
+<p>🔗 <a href="https://github.com/shc6260/SourceTrail">저장소 보기 →</a></p>
+<p>
+<img src="https://img.shields.io/badge/C%23-4285F4?style=flat-square" alt="C#">
+<img src="https://img.shields.io/badge/Roslyn-4285F4?style=flat-square" alt="Roslyn">
+<img src="https://img.shields.io/badge/MCP-4285F4?style=flat-square" alt="MCP">
+<img src="https://img.shields.io/badge/SQL-4285F4?style=flat-square" alt="SQL">
+<img src="https://img.shields.io/badge/.NET-4285F4?style=flat-square" alt=".NET">
+</p>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
 <td width="100%" valign="top"><h3><a href="https://github.com/shc6260/CurrentPageLens">CurrentPageLens</a></h3>
 <hr>
-<p>현재 보고 있는 웹페이지를 로컬 AI로 분석하는 Chrome 확장 프로그램.</p>
-<p>텍스트와 이미지를 수집하고, 프리셋과 질문에 맞춰 분석한 결과를 사이드 패널에 표시합니다.</p>
+<p>Chrome Built-in AI를 활용해 현재 웹페이지를 로컬에서 분석하는 확장 프로그램.</p>
+<p>텍스트·이미지 분석, 질문과 프리셋, 원문 근거 연결 및 JSON 내보내기를 지원합니다.</p>
 <p>🔗 <a href="https://github.com/shc6260/CurrentPageLens">저장소 보기 →</a></p>
 <p>
 <img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=flat-square" alt="Chrome Extension">
@@ -43,7 +64,7 @@
 
 <br>
 
-<h2>🖥 Windows · 데스크톱</h2>
+<h2>🖥 Windows Applications</h2>
 
 <table>
 <tr>
@@ -100,7 +121,7 @@
 
 <br>
 
-<h2>🌐 서버 · Spring</h2>
+<h2>🌐 Backend · Learning</h2>
 
 <table>
 <tr>
@@ -127,6 +148,6 @@
 
 <br>
 
-<h2>📚 학습 · 실험</h2>
+<h3>📚 Study</h3>
 
 <p>🔗 <a href="https://github.com/shc6260/Study">Study</a></p>
