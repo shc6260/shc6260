@@ -62,6 +62,25 @@
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="100%" valign="top">
+<h3><a href="https://github.com/shc6260/CommitMineSweeper">CommitMineSweeper</a></h3>
+<hr>
+<p>SVN 커밋 전에 변경사항을 검토하고 선택한 파일을 커밋할 수 있는 WPF 데스크톱 도구.</p>
+<p>Codex CLI로 변경 코드와 관련 사용처를 검토하고, 문제 지적과 확인 질문을 해당 diff 줄에 표시합니다.</p>
+<p>🔗 <a href="https://github.com/shc6260/CommitMineSweeper">저장소 보기 →</a></p>
+<p>
+<img src="https://img.shields.io/badge/C%23-4285F4?style=flat-square" alt="C#">
+<img src="https://img.shields.io/badge/WPF-4285F4?style=flat-square" alt="WPF">
+<img src="https://img.shields.io/badge/MVVM-4285F4?style=flat-square" alt="MVVM">
+<img src="https://img.shields.io/badge/SVN-4285F4?style=flat-square" alt="SVN">
+<img src="https://img.shields.io/badge/Codex_CLI-4285F4?style=flat-square" alt="Codex CLI">
+</p>
+</td>
+</tr>
+</table>
+
 <br>
 
 <h2>🖥 Windows Applications</h2>
