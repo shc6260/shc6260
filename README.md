@@ -48,6 +48,25 @@
 
 <table>
 <tr>
+<td width="100%" valign="top">
+<h3><a href="https://github.com/shc6260/CommitMineSweeper">CommitMineSweeper</a></h3>
+<hr>
+<p>AI는 확률에 기반해 코드를 생성합니다. 그럴듯한 코드도 요구사항을 놓치거나 기존 동작에 예상치 못한 영향을 줄 수 있습니다.</p>
+<p>CommitMineSweeper는 잘못된 변경이 반영되는 일을 줄이기 위해 만든 WPF 앱입니다. SVN 커밋 전에 변경 코드와 관련 사용처를 검토하고, 문제 지적과 확인 질문을 해당 변경 줄에 보여줘 개발자가 근거를 보고 최종 판단할 수 있게 돕습니다.</p>
+<p>🔗 <a href="https://github.com/shc6260/CommitMineSweeper">저장소 보기 →</a></p>
+<p>
+<img src="https://img.shields.io/badge/C%23-4285F4?style=flat-square" alt="C#">
+<img src="https://img.shields.io/badge/WPF-4285F4?style=flat-square" alt="WPF">
+<img src="https://img.shields.io/badge/MVVM-4285F4?style=flat-square" alt="MVVM">
+<img src="https://img.shields.io/badge/SVN-4285F4?style=flat-square" alt="SVN">
+<img src="https://img.shields.io/badge/Codex_CLI-4285F4?style=flat-square" alt="Codex CLI">
+</p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="100%" valign="top"><h3><a href="https://github.com/shc6260/CurrentPageLens">CurrentPageLens</a></h3>
 <hr>
 <p>Chrome Built-in AI를 활용해 현재 웹페이지를 로컬에서 분석하는 확장 프로그램.</p>
@@ -57,25 +76,6 @@
 <img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=flat-square" alt="Chrome Extension">
 <img src="https://img.shields.io/badge/Local_AI-4285F4?style=flat-square" alt="Local AI">
 <img src="https://img.shields.io/badge/Side_Panel-4285F4?style=flat-square" alt="Side Panel">
-</p>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="100%" valign="top">
-<h3><a href="https://github.com/shc6260/CommitMineSweeper">CommitMineSweeper</a></h3>
-<hr>
-<p>SVN 커밋 전에 변경사항을 검토하고 선택한 파일을 커밋할 수 있는 WPF 데스크톱 도구.</p>
-<p>Codex CLI로 변경 코드와 관련 사용처를 검토하고, 문제 지적과 확인 질문을 해당 diff 줄에 표시합니다.</p>
-<p>🔗 <a href="https://github.com/shc6260/CommitMineSweeper">저장소 보기 →</a></p>
-<p>
-<img src="https://img.shields.io/badge/C%23-4285F4?style=flat-square" alt="C#">
-<img src="https://img.shields.io/badge/WPF-4285F4?style=flat-square" alt="WPF">
-<img src="https://img.shields.io/badge/MVVM-4285F4?style=flat-square" alt="MVVM">
-<img src="https://img.shields.io/badge/SVN-4285F4?style=flat-square" alt="SVN">
-<img src="https://img.shields.io/badge/Codex_CLI-4285F4?style=flat-square" alt="Codex CLI">
 </p>
 </td>
 </tr>
