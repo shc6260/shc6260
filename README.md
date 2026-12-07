@@ -32,8 +32,9 @@
 <td width="100%" valign="top">
 <h3><a href="https://github.com/shc6260/SourceTrail">SourceTrail MCP</a></h3>
 <hr>
-<p>C# WinForms·WCF·SQL 기반 레거시 프로젝트의 코드 탐색을 지원하는 MCP 서버.</p>
-<p>Roslyn·ScriptDom 기반 정적 분석으로 화면 이벤트, 서비스 및 DB 호출 지점을 탐색하며, 공유 서버와 증분 색인으로 검색 효율을 개선합니다.</p>
+<p>레거시 업무 시스템의 수정 요청은 "접수 저장 로직을 확인해 달라"처럼 업무 동작으로 시작하지만, 실제 코드는 화면 이벤트·WCF 프록시와 서버 구현·생성된 TableAdapter·저장 프로시저에 흩어져 있습니다. AI가 문자열 검색으로 조사하면 같은 이름의 후보를 반복해서 읽느라 입력량이 늘고, 중요한 DB 호출을 놓치기도 합니다.</p>
+<p>SourceTrail은 코드의 직접 호출 관계를 미리 분석해 저장해 두고, AI가 반복 검색 대신 저장된 관계를 한 단계씩 조회하게 하는 MCP 서버입니다. Roslyn·ScriptDom 정적 분석으로 화면 이벤트에서 서비스, DB 명령, SQL 정의까지 파일·줄 근거와 함께 찾습니다.</p>
+<p>같은 조사 질문 9유형에서 직접 검색보다 30% 빨랐고, 필수 근거는 모두 찾았습니다. Claude Code·Codex 플러그인으로 설치합니다.</p>
 <p>🔗 <a href="https://github.com/shc6260/SourceTrail">저장소 보기 →</a></p>
 <p>
 <img src="https://img.shields.io/badge/C%23-4285F4?style=flat-square" alt="C#">
